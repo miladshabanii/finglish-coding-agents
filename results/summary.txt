@@ -1,0 +1,28 @@
+| Model | English | Persian script | Finglish |
+| :-- | --: | --: | --: |
+| claude-sonnet-5-5 | 50/50 | 50/50 | 50/50 |
+| gpt-6.2-sol | 57/60 | 60/60 | 60/60 |
+| glm-5.3-flash | 60/60 | 60/60 | 58/60 |
+| gpt-6-luna | 55/60 | 59/60 | 57/60 |
+| claude-sonnet-5-6 | 60/60 | 60/60 | 57/60 |
+| gpt-5.6-luna | 56/60 | 58/60 | 55/60 |
+| deepseek-v4.1-flash-1214 | 59/60 | 59/60 | 55/60 |
+| qwen4-35b-a3b | 58/60 | 58/60 | 53/60 |
+| claude-haiku-5-5 | 100/100 | 100/100 | 86/100 |
+| gemma-4-31b-it | 60/60 | 60/60 | 51/60 |
+| claude-sonnet-4-6 | 55/60 | 57/60 | 50/60 |
+| gpt-oss-120b | 57/60 | 55/60 | 46/60 |
+| claude-haiku-4-5 | 52/60 | 56/60 | 30/60 |
+| mistral-small-2603 | 24/40 | 11/40 | 2/40 |
+
+Repairs, claude-haiku-5-5, first ten tasks: textbook spelling 39/50 | translate first 37/50
+
+en: 31 wrong of 810 (without Mistral) {'clean_tags': 9, 'low_battery': 6, 'next_version': 6, 'elevator': 4, 'next_run': 2, 'ranges': 2, 'merge_rows': 1, 'stock': 1}
+
+fa: 18 wrong of 810 (without Mistral) {'elevator': 8, 'low_battery': 4, 'merge_rows': 2, 'next_version': 2, 'next_run': 1, 'username': 1}
+
+fi: 102 wrong of 810 (without Mistral) {'split_bill': 20, 'stock': 13, 'elevator': 11, 'low_battery': 10, 'refund': 7, 'next_run': 7, 'shifts': 5, 'username': 4, 'order_total': 4, 'dedupe': 4, 'top_errors': 3, 'merge_rows': 3, 'ranking': 3, 'password_ok': 2, 'clean_tags': 2, 'quiz_score': 2, 'next_version': 1, 'parking': 1}
+
+split_bill in Finglish: 19 of 41 runs give ties to the earlier person, 8 models
+
+Finglish minus Persian script, share of wrong runs, equal weight per model: 10 points, 95% interval over tasks 6 to 15
