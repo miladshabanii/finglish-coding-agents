@@ -6,7 +6,7 @@ R=[r for r in R if not(r["model"]=="claude-haiku-4-5" and r["rep"]>2)]  # four e
 wrong=lambda r:[i for i,o in enumerate(r["ok"]) if not o and (r["task"],i) not in NOT_COUNTED]
 C=collections.defaultdict(list)
 for r in R: C[r["model"],r["lang"]].append(r)
-M=sorted({r["model"] for r in R},key=lambda m:-sum(not wrong(r) for r in C[m,"fi"])/len(C[m,"fi"]))
+M=sorted({r["model"] for r in R},key=lambda m:(-sum(not wrong(r) for r in C[m,"fi"])/len(C[m,"fi"]),m))
 cell=lambda m,l:f"{sum(not wrong(r) for r in C[m,l])}/{len(C[m,l])}"
 print("| Model | English | Persian script | Finglish |\n| :-- | --: | --: | --: |")
 for m in M: print(f"| {m.split('/')[-1]} | "+" | ".join(cell(m,l) for l in("en","fa","fi"))+" |")
