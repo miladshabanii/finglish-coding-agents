@@ -1,6 +1,6 @@
 # Does a coding agent understand Finglish?
 
-Tasks, code and every answer behind the article "I Write to My Coding Agent in Finglish. Does It Understand Me?" (Medium).
+Tasks, code and every answer behind the article [I Write to My Coding Agent in Finglish. Does It Understand Me?](https://medium.com/@miladshabanii/i-write-to-my-coding-agent-in-finglish-does-it-understand-me-65a2675f4904) on Medium.
 
 Finglish is Persian typed with Latin letters. 20 small programming tasks exist in English (`en`), Persian script (`fa`) and Finglish (`fi`). The Persian and the Finglish text use the same words. A coding agent gets one text, writes a function, and hidden checks test every rule. A run counts as right only if all checks pass.
 
